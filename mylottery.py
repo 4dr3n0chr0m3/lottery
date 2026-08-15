@@ -2,7 +2,7 @@ import random
 import time
 
 print("-" * 40)
-print("      ruben's first lottery!!!1!11!")
+print("      chrome's first lottery!!!1!11!")
 print("=" * 40)
 print()
 
